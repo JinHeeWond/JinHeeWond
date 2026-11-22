@@ -156,12 +156,8 @@ Azure Kinect로 수집한 수면 자세 데이터를 사용자별로 조회하�
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JinHeeWond&show_icons=true&theme=github_dark&hide_border=true&title_color=F0883E&icon_color=F0883E">
-  <img alt="GitHub Stats" height="170" src="https://github-readme-stats.vercel.app/api?username=JinHeeWond&show_icons=true&hide_border=true&title_color=F0883E&icon_color=F0883E">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=JinHeeWond&layout=compact&theme=github_dark&hide_border=true&title_color=F0883E&icon_color=F0883E">
-  <img alt="Top Languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JinHeeWond&layout=compact&hide_border=true&title_color=F0883E&icon_color=F0883E">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JinHeeWond&show_icons=true&hide=stars&hide_rank=true&theme=github_dark&hide_border=true&title_color=F0883E&icon_color=F0883E">
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=JinHeeWond&show_icons=true&hide=stars&hide_rank=true&hide_border=true&title_color=F0883E&icon_color=F0883E">
 </picture>
 
 </div>
