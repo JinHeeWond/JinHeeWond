@@ -23,6 +23,7 @@ Interested in AI-powered service development and systems designed around real-wo
 
 - **내가 맡은 부분** · Next.js 대시보드에 Supabase 로그인과 Kinect/Python 수면 자세 로그를 연결했습니다. 기록 화면의 무작위 시뮬레이터를 로그인 계정의 새 로그를 3초마다 조회하는 방식으로 교체했습니다.
 - **데이터 수신 상태** · 새 로그가 들어오면 자세·집계·이벤트 목록을 갱신하고, 아직 들어온 로그가 없으면 수신 대기 상태를 표시하도록 구현했습니다.
+- **검증** · 모의 Supabase 응답으로 계정별 3초 조회, 수신 대기, 자세·집계·이벤트 갱신, 일시 정지 후 응답 무시를 확인했습니다. [기록 화면 테스트 4개 통과 →](https://github.com/JinHeeWond/sleep-dashboard#기록-화면-테스트)
 
 [저장소 보기 →](https://github.com/JinHeeWond/sleep-dashboard) · [기록 화면 연동 변경 보기 →](https://github.com/JinHeeWond/sleep-dashboard/commit/c0ce671b9757dc8d322b4c4ca5ba441abad93437)
 
