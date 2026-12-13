@@ -12,6 +12,13 @@ Interested in AI-powered service development and systems designed around real-wo
 
 </div>
 
+### 🚀 Get(it)Done · Research Agent
+
+- **설계** · LangGraph 중앙 라우터로 요청 명확화 → 계획 → 검색 → 초안 → 답변 검토를 연결했습니다. 질문 중복 감지와 재작업 횟수 상한도 구현했습니다.
+- **검증** · 외부 API 없이 실행되는 테스트 21개를 추가하고, 발견한 버그 2건을 회귀 테스트로 남겼습니다. 답변 검토 전후의 품질을 비교하는 평가 스크립트도 작성했습니다.
+
+[코드와 설계 기록 보기 →](https://github.com/JinHeeWond/agent)
+
 <br/>
 
 ## 🏆 Awards & Honors
