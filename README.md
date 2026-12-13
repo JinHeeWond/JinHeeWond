@@ -42,13 +42,13 @@ Interested in AI-powered service development and systems designed around real-wo
 Claude·GPT·Gemini 등 여러 AI 모델을 하나의 인터페이스에서 전환해 쓰는 멀티모델 AI 플랫폼입니다.
 대화를 넘어 코드·문서·스프레드시트·이미지까지 생성·편집할 수 있는 생산성 서비스로 설계했습니다.
 
-- **AI Agent 아키텍처 설계** — LangChain·LangGraph 기반 에이전트 구조, RAG 파이프라인, 외부 도구 호출·웹/코드 검색 통합
+- **[AI Agent 아키텍처 설계](https://github.com/JinHeeWond/agent)** — LangGraph Central Router 에이전트(명확화 질문 → 계획 → 한/영 검색 → 초안 → 자기 비평) 직접 설계, 루프 상한·질문 중복 감지·컨텍스트 요약으로 무한 루프와 토큰 초과 해결, 테스트 21개·리플렉션 전후 품질 평가 구축
 - **AI 응답 품질 평가 프레임워크 구축** — 모델별 응답을 정확도·일관성·맥락 유지 기준으로 비교 평가, 품질 기준 수립
 - **인증·DB 설계** — Firebase·Supabase 기반 인증 및 벡터 검색 데이터 흐름 설계
 
 `Next.js` `FastAPI` `LangChain` `LangGraph` `RAG` `Supabase`
 
-[AI Agent Repository →](https://github.com/JinHeeWond/agent)
+[🤖 AI Agent 코드 · 설계 기록 보기 →](https://github.com/JinHeeWond/agent)
 
 ---
 
