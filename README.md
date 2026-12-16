@@ -42,7 +42,8 @@ I built **sign-in and personal sleep records** for a dashboard that displays pos
 | 2025.11 | 한동대학교 SW창업경진대회 **우수상** | Get(it)Done |
 | 2026.11 | Upstage AI 해커톤 **장려상** | — |
 | 2025.11 | 한동 SW페스티벌 **장려상** | Bookgie |
-| 2026.04 | 이화여자대학교 Tex-Corps · POSTECH 이노테크 지원사업 선정 | Get(it)Done |
+| 2026.04 | 이화여자대학교 Tex-Corps 지원사업 선정 | Get(it)Done |
+| 2026.04 | POSTECH 이노테크 지원사업 선정 | Get(it)Done |
 
 ## Research & Activities
 
