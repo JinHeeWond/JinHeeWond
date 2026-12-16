@@ -49,8 +49,8 @@ I built **sign-in and personal sleep records** for a dashboard that displays pos
 
 - **IWL Partners · JOG Foot Care Project** (Jul–Dec 2026)  
   Researched how to link gait data with 3D foot models.
-- **Venturers · IT Entrepreneurship Club** (Jul 2025–Jun 2026)  
-  Designed the AI agent for Get(it)Done and evaluated response quality across models.
+- **Venturers · IT Entrepreneurship Lab** (Jul 2025–Jun 2026)  
+  Designed the AI agent for Get(it)Done and evaluated response quality across multiple LLMs.
 - **DATA VENTURE Challenge** (Sep–Nov 2025)  
   Worked on a software project using company data and completed AWS AI & Cloud training.
 - **LIKELION · Frontend Developer, 13th Cohort** (Dec 2024–Sep 2025)  
