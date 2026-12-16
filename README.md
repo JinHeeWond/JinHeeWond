@@ -1,7 +1,5 @@
 # Jin Hee Won
 
-**Frontend & AI Developer** · Computer Engineering at Handong Global University
-
 I build web apps that help people make sense of research findings and sensor data. I use React and Next.js for interfaces and Python and LangGraph for AI agents.
 
 ## Featured Projects
