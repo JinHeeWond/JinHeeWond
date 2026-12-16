@@ -32,9 +32,9 @@ I built **sign-in and personal sleep records** for a dashboard that displays pos
 | [Bookgie](https://github.com/LikeLionHGU/GIGGAL_Front) | Visualized reading progress and designed the interface to help readers stay focused. | React, JavaScript |
 | [Task API](https://github.com/JinHeeWond/task-api) | Built a task management API with completion filters and deployed it to Render. | Spring Boot, Docker |
 
-## 수상 및 선정
+## Awards & Honors
 
-| 일자 | 수상 및 선정 내역 | 프로젝트 |
+| Date | Award or Selection | Project |
 | --- | --- | --- |
 | 2026.11 | Upstage AI 해커톤 **장려상** | — |
 | 2026.06 | 한동대학교 캡스톤 페스티벌 **최우수상** | Get(it)Done |
